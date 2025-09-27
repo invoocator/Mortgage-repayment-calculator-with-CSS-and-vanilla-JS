@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Yellowtail&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="estilo.css">
+  <title>Frontend Mentor | Mortgage repayment calculator</title>
+  <style>
+
+  </style>
+</head>
+
+
+
+<body>
+
+  <div class="total">
+    <div class="formuIzq">
+
+      <div class="titulo">
+        <h2>Mortgage Calculator</h2>
+        <p class="limpiarTodo"><u>Clear All</u></p>
+      </div>
+
+
+      <p class="primerLabel">Mortgage Amount</p>
+      <div class="cantidad">
+        <div class="libraSimbolo">£</div>
+        <input type="text" class="inputLibra" name="cantidad">
+      </div>
+      <p class="catidadError error"></p>
+
+      <div class="añosInteres">
+        <div class="años">
+          <label for="añoslables">Mortgagw Term</label>
+          <div class="interiorAños">
+            <input type="text" name="añoslables" class="añosInput añosInteresInput">
+            <div class="añosDiv añosInteresDiv">
+              <p class="pYear pYears"><strong>years</strong>
+            </div>
+            </p>
+          </div>
+          <p class="añosErrores error"></p>
+        </div>
+
+        <div class="interes">
+          <label for="inetresLabel">Interes Rate</label>
+          <div class="interiorInteres">
+            <input type="text" name="inetresLabel" class="interesInput añosInteresInput">
+            <div class="interesDiv añosInteresDiv">
+              <p class="pYear pPorcentaje"><strong>%</strong></p>
+            </div>
+          </div>
+          <p class="interesErrores error"></p>
+        </div>
+      </div>
+
+      <div class="radioDiv">
+        <p class="primerLabel">Mortgage Type</p>
+        <div class="radioExt">
+          <div class="primerRadio primerRadioo radioTotal">
+            <div class="radioUnoInterior">
+              <div class="circulouno circuloDiv circuloTres" onclick="eleccionUno()" value="1"></div>
+              <p><strong>Repayment</strong></p>
+            </div>
+          </div>
+          <div class="segundoRadio radioTotal">
+            <div class="primerRadio segundoRadioo radioTotal">
+              <div class="radioUnoInterior">
+                <div class="circulouno circuloDiv circuloDos" onclick="eleccionDos()" value="0"></div>
+                <p><strong>Interest Only</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="errorRadio error"></p>
+      </div>
+
+      <div class="aceptar">
+        <img src="images/icon-calculator.svg" alt="">
+        <p><strong>Calculate Repayments</strong></p>
+      </div>
+    </div>
+
+    <div class="formuDer">
+      <div class="imagen">
+        <img src="images/illustration-empty.svg" alt="">
+      </div>
+      <div class="letras">
+        <h3>Result shown here</h3>
+        <p>complete the form and click "calculate Repayments" to see what your monthly repayments would be.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Yuri Murugarren</a>.
+  </div>
+
+  <script src="codigo.js"></script>
+</body>
+
+
+
+</html>

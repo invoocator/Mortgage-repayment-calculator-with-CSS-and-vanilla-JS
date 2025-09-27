@@ -1,0 +1,206 @@
+ .total {
+  margin: auto;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      font-family: "YPlus Jakarta Sans", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+      width: 800px;
+      height: 3000px;
+    }
+    @media (max-width: 750px){
+      .total{
+        display: block;
+      }
+    }
+    .limpiarTodo{
+      cursor: pointer;
+    }
+
+    .formuIzq {
+      padding: 1%;
+      width: 300px;
+    }
+
+    .titulo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .titulo > p{
+      font-size: 12px;
+    }
+
+    label{
+      margin-bottom: 2%;
+    }
+    .primerLabel{
+      margin-bottom: 2%;
+    }
+    .cantidad {
+      display: flex;
+    }
+
+    .libraSimbolo {
+      padding: 2%;
+      border: 1px solid #8F8F9D;
+      border-right: none;
+    }
+
+    .inputLibra {
+      border: 1px solid #8F8F9D;
+      border-left: none;
+      width: 100%;
+      font-size: 1vw;
+      cursor: pointer;
+    }
+
+    .añosInteres {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .años {
+      display: flex;
+      flex-wrap: wrap;
+      width: 50%;
+    }
+
+    .interiorAños {
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+
+    .añosInteresInput {
+      border: 1px solid #8F8F9D;
+      border-right: none;
+      width: 80%;
+      height: 14px;
+      padding: 6.9%;
+      font-size: 1vw;
+      cursor: pointer;
+    }
+
+    .añosInteresDiv {
+      display: flex;
+      align-items: center;
+      border: 1px solid #8F8F9D;
+      border-left: none;
+      width: 20%;
+      height: 23px;
+      padding: 4.05%;
+      font-size: 12px;
+    }
+
+    .interes {
+      display: flex;
+      flex-wrap: wrap;
+      width: 50%;
+    }
+
+    .interiorInteres {
+      display: flex;
+      align-items: center;
+      width: 100%;
+
+    }
+
+    .primerRadio {
+      display: flex;
+      width: 100%;
+      margin-bottom: 2%;
+    }
+
+    .radioUnoInterior {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      border: 1px solid #000;
+    }
+
+    .circuloDiv {
+      margin-right: 4%;
+      margin-left: 4%;
+      width: 0.8vw;
+      height: 0.8vw;
+      border: 1px solid #000;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .aceptar {
+      font-family: "paragraph";
+      display: flex;
+      justify-content: center;
+      border: 1px solid #000;
+      width: 250px;
+      border-radius: 30px;
+      background-color: yellow;
+      padding: 1%;
+      cursor: pointer;
+    }
+
+    .formuDer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid #000;
+      border-radius: 0px 15px 15px 60px;
+      background-color: hsl(202, 55%, 16%);
+      text-align: center;
+      color: white;
+      width: 300px;
+      height: 400px;
+      padding: 2%;
+    }
+ 
+    .error {
+      margin-top: 0%;
+      font-size: 0.6vw;
+    }
+    input{
+      font-size: 1.5vw;
+    }
+    .circuloTres{
+      background-color: yellow;
+      border: 1px solid yellow;
+    }
+    .primerRadioo{
+      border: 1px solid yellow;
+    }
+    .central{ 
+      text-align: start;
+      padding-left: 10%;
+      border: 1px solid #000;
+      border-top: 5px solid yellow;
+      background-color: hsl(201, 93%, 6%);
+      border-radius: 10px 10px 0px 0px;
+      width: 95%;
+    }
+    .letrasArriba{
+      text-align: left;
+    }
+    .centralInferior{
+      width: 90%;
+      border-top: 1px solid hsl(203, 41%, 72%);
+    }
+    .centralInferior > p{
+      margin-bottom: 0px;
+    }
+    .centralInferior > h2{
+      margin-top: 0px;
+    }
+    .centrlSuperior > p{
+      margin-bottom: 0px;
+    }
+    .centrlSuperior > h1{
+      margin-top: 0px;
+    }
+    input{
+        
+       outline: none;
+    }
+ 
